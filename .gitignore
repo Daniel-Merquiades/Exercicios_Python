@@ -1,0 +1,14 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Chaves e senhas
+.env
+
+# Configurações locais do VS Code
+.vscode/
