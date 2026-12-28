@@ -13,3 +13,5 @@ for i in range(qtd_filmes):
     filmes.append(filme)
 
 mostrar_filmes(filmes)
+
+# Versão do código utilizando a função def, ajuda a ficar mais organizado.

@@ -18,3 +18,5 @@ while True:
     else:
         print("Apenas responda com sim ou não")
         break
+
+    # O código pede uma quantidade de filmes que o usuário quer adicionar, logo após pede os nomes dos filmes, por fim mostra os filmes em ordem de lista, caso o usuário queira inserir novamente outros filmes basta apenas dizer sim, caso o contrário digite não. O código funciona perfeitamente e utiliza o enumerate() de forma correta, o exercício foi proposto que utilizasse a função def para deixar o código mais organizado, entretanto acabei não observando essa requisição pedida na tarefa e não inseri essa função no código.

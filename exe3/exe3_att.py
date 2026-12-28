@@ -38,3 +38,4 @@ while True:
             print("Responda com sim ou não.")
 
 
+# Versão com atualizações da ia, o break da pergunta de repetição volta ao loop principal para cadastrar outra lista; exit() encerra o programa quando a resposta é “não”.
