@@ -27,3 +27,6 @@ try:
         print("Apenas digite as operações mencionadas! Qualquer outra coisa será invalidada")
 except ZeroDivisionError:
     print("Não é possível dividir por zero.")
+
+
+# A ia elogiou o código e disse que está funcionando perfeitamente ao que ela pediu, entretanto o código poderia ficar menor usando o if dessa maneira:                       if operação not in "+-*/": print("Operação inválida."), exit().
