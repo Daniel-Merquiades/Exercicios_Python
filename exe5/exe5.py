@@ -11,4 +11,11 @@ print(f"Quantidade de filmes cadastrados: {len(set(filmes))}")
 
 '''
 O código foi concluido, primeiro inserimos a lista para armazenar os filmes que serão inseridos pelo usuário, logo após faz o loop com o for, o append armazenará os filmes dentro da lista, após isso criamos outro loop para exibir ao terminal os filmes selecionados (excluindo os repetidos), e por ultimo mostramos quantos filmes foram iseridos com o comando len.
+
+
+Pontos a melhorar segundo a IA:
+Você cria set(filmes) duas vezes. É mais claro criar o conjunto uma vez e reutilizá-lo.
+len(set(filmes)) conta filmes diferentes, não todos os filmes digitados. O título da mensagem poderia deixar isso explícito.
+O programa aceita nomes vazios.
+Conjuntos não garantem uma ordem específica. Além disso, "Duna" e "duna" são considerados valores diferentes.
 '''
