@@ -18,4 +18,12 @@ Você cria set(filmes) duas vezes. É mais claro criar o conjunto uma vez e reut
 len(set(filmes)) conta filmes diferentes, não todos os filmes digitados. O título da mensagem poderia deixar isso explícito.
 O programa aceita nomes vazios.
 Conjuntos não garantem uma ordem específica. Além disso, "Duna" e "duna" são considerados valores diferentes.
+
+
+Possíveis atualizações:
+
+Rejeitar nomes vazios e pedir o nome novamente.
+Tratar maiúsculas e minúsculas como iguais, para que "Duna" e "duna" não contem como filmes diferentes.
+Exibir também quantas entradas foram digitadas ao todo e quantas eram duplicatas.
+
 '''
